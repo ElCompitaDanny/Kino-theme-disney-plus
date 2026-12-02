@@ -1,11 +1,11 @@
 {
   "id": "theme-disney-plus",
   "name": "Disney+",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Disney+: réplica fiel de Disney+ actual en Móvil y Android TV (obsidiana #13151B, acentos turquesa aurora #008F9E / #00D2B8, píldoras pizarra y logotipo kino+ con arco estelar). No oficial. / Disney+: faithful current Disney+ Mobile & TV UI theme (#13151B obsidian & #00D2B8 teal). Unofficial.",
+  "description": "Disney+: réplica fiel de Disney+ actual en Móvil y Android TV (obsidiana #12141A, acentos turquesa aurora #008F9E / #00D2B8, píldoras pizarra y logotipo kino+ con arco estelar). No oficial. / Disney+: faithful current Disney+ Mobile & TV UI theme (#12141A obsidian & #008F9E teal). Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -86,6 +86,14 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#008F9E",
+            "#00D2B8",
+            "#0678FF",
+            "#00A8E8"
+          ]
+        },
         "shape.cardRadius": {
           "min": 6,
           "max": 18
