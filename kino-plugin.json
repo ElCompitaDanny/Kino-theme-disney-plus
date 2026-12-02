@@ -1,11 +1,11 @@
 {
   "id": "theme-disney-plus",
   "name": "Disney+",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Disney+: réplica fiel de Disney+ actual en Móvil y Android TV (obsidiana #12141A, acentos turquesa aurora #008F9E / #00D2B8, píldoras pizarra y logotipo kino+ con arco estelar). No oficial. / Disney+: faithful current Disney+ Mobile & TV UI theme (#12141A obsidian & #008F9E teal). Unofficial.",
+  "description": "Disney+: réplica fiel de Disney+ actual en Móvil y Android TV (obsidiana #12141A, acentos turquesa aurora #007582 / #00D2B8, píldoras pizarra y logotipo kino+ con arco estelar). No oficial. / Disney+: faithful current Disney+ Mobile & TV UI theme (#12141A obsidian & #007582 teal). Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -19,7 +19,7 @@
         "en": "Disney+"
       },
       "colors": {
-        "accent": "#008F9E",
+        "accent": "#007582",
         "onAccent": "#FFFFFF",
         "background": "#12141A",
         "surface": "#1A1D26",
@@ -88,10 +88,10 @@
       "adjustable": {
         "colors.accent": {
           "swatches": [
-            "#008F9E",
-            "#00D2B8",
-            "#0678FF",
-            "#00A8E8"
+            "#007582",
+            "#006D7A",
+            "#006680",
+            "#026AA7"
           ]
         },
         "shape.cardRadius": {
@@ -117,7 +117,7 @@
             "type": "gradient",
             "colors": [
               "#00A8B8",
-              "#007382"
+              "#007582"
             ],
             "angle": 180
           },
@@ -211,7 +211,7 @@
             "type": "gradient",
             "colors": [
               "#00D2B8",
-              "#008F9E"
+              "#007582"
             ],
             "angle": 0
           }
@@ -232,7 +232,7 @@
               "type": "gradient",
               "colors": [
                 "#00A8B8",
-                "#007382"
+                "#007582"
               ],
               "angle": 180
             },
@@ -317,7 +317,7 @@
               "type": "gradient",
               "colors": [
                 "#00A8B8",
-                "#007382"
+                "#007582"
               ],
               "angle": 180
             },
@@ -368,7 +368,7 @@
               "type": "gradient",
               "colors": [
                 "#00D2B8",
-                "#008F9E"
+                "#007582"
               ],
               "angle": 0
             }
